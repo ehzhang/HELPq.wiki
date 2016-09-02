@@ -21,5 +21,5 @@
 
 ###Tips
 
-* If you messed up, run `meteor reset`
+* If you messed up, run `meteor reset` to delete the Mongo database
 * Easily put SSL encryption on your page to protect your users' privacy by moving your DNS to [CloudFlare](https://www.cloudflare.com/)
