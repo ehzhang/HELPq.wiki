@@ -17,7 +17,7 @@
     3. Set enable to `true`
 7. Run `./create_config` to initialize the configuration file (and every time you change it)
 8. Run `meteor` in command line to build and run the project
-9. [Cordova for mobile](https://guide.meteor.com/mobile.html#installing-prerequisites-ios)
+9. [Cordova for mobile](https://guide.meteor.com/mobile.html#installing-prerequisites-ios) (currently only iOS and Android)
 
 ###Tips
 
