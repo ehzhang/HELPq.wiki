@@ -1,6 +1,6 @@
 ##Setup for dummies
 
-1. Clone the git repo
+1. Clone the git repo or download/extract the .zip
 2. [Install Meteor](https://www.meteor.com/install)
 3. Change the admin password in `private/config.json.template`
 4. Facebook login:
