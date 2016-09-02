@@ -18,8 +18,8 @@
 7. Run `./create_config` to initialize the configuration file (and every time you change it)
 8. Run `meteor` in command line to build and run the project
 9. [Cordova for mobile](https://guide.meteor.com/mobile.html#installing-prerequisites-ios) (currently only iOS and Android)
-    1. `meteor add-platform ios`
-    2. `meteor add-platform android`
+    1. `meteor add-platform ios android`
+    2. Test: `meteor run ios android`
     3. `meteor build`
 
 ###Tips
