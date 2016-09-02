@@ -17,6 +17,9 @@
     3. Set enable to `true`
 7. Run `./create_config` to initialize the configuration file (and every time you change it)
 8. Run `meteor` in command line to build and run the project
-9. Cordova for mobile
+9. [Cordova for mobile](https://guide.meteor.com/mobile.html#installing-prerequisites-ios)
 
-If you messed up, run `meteor reset`
+###Tips
+
+* If you messed up, run `meteor reset`
+* Easily put SSL encryption on your page to protect your users' privacy by moving your DNS to [CloudFlare](https://www.cloudflare.com/)
