@@ -1,0 +1,1 @@
+1. [Install Meteor](https://www.meteor.com/install)
