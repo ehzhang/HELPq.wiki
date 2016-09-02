@@ -9,3 +9,5 @@
 5. Run `./create_config` to initialize the configuration file (and every time you change it)
 6. Run `meteor` in command line to build and run the project
 7. Cordova for mobile
+
+If you messed up, run `meteor reset`
