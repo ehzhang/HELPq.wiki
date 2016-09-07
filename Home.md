@@ -21,7 +21,8 @@
     1. [Fulfill pre-reqs for iOS and Android](https://guide.meteor.com/mobile.html#installing-prerequisites)
     2. `meteor add-platform ios android`
     3. Test: `meteor run ios android`
-    4. [Build and configure the applications](https://guide.meteor.com/mobile.html#building-and-submitting)
+    4. [Build and configure the applications](https://guide.meteor.com/mobile.html#building-and-submitting). Hints:
+         1. For Android, check your build tools versions by going to `$ANDROID_HOME/build-tools` and seeing what numbers are available
 
 ###Tips
 
